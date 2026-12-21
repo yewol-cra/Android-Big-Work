@@ -1,0 +1,57 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">像素贪吃蛇</string>
+
+    <!-- 主菜单 -->
+    <string name="menu_title">PIXEL SNAKE</string>
+    <string name="menu_subtitle">像 素 贪 吃 蛇 · 三 关 挑 战</string>
+    <string name="best_score">最高分 %1$d</string>
+    <string name="continue_format">继续游戏 · 第 %1$d 关 · %2$d 分</string>
+    <string name="choose_level">选择关卡</string>
+    <string name="level_name_format">第 %1$d 关 · %2$s</string>
+    <string name="level_locked">第 %1$d 关 · 未解锁</string>
+    <string name="menu_record">历史战绩</string>
+    <string name="menu_hint">滑动屏幕或点击方向键控制，吃满目标食物即可通关</string>
+
+    <!-- 游戏界面 -->
+    <string name="hud_level">第 %1$d 关 · %2$s</string>
+    <string name="hud_score">分数 %1$d</string>
+    <string name="hud_target">食物 %1$d/%2$d</string>
+    <string name="key_up">上</string>
+    <string name="key_down">下</string>
+    <string name="key_left">左</string>
+    <string name="key_right">右</string>
+    <string name="action_pause">暂停</string>
+
+    <!-- 对话框与提示 -->
+    <string name="start_title">第 %1$d 关 · %2$s</string>
+    <string name="start_message">目标：吃满 %1$d 个食物\n速度：%2$d 毫秒/格\n每个食物：%3$d 分\n\n滑动屏幕或点击方向键控制方向</string>
+    <string name="start_message_resume">已读取存档\n当前分数：%1$d\n目标：吃满 %2$d 个食物</string>
+    <string name="action_start">开始</string>
+    <string name="action_resume">继续</string>
+    <string name="action_restart">重新开始</string>
+    <string name="action_exit_save">保存并退出</string>
+    <string name="action_back_menu">返回主菜单</string>
+    <string name="action_next_level">进入下一关</string>
+    <string name="action_play_again">再来一次</string>
+    <string name="pause_title">游戏暂停</string>
+    <string name="pause_message">当前进度已自动保存到数据库</string>
+    <string name="win_title">通关！</string>
+    <string name="win_message">本关得分 %1$d\n用时 %2$d 秒\n已解锁第 %3$d 关</string>
+    <string name="win_message_last">本关得分 %1$d\n用时 %2$d 秒\n恭喜完成全部三关</string>
+    <string name="lose_title">游戏结束</string>
+    <string name="lose_message">本局得分 %1$d\n撞到墙壁、石块或自身，再试一次吧</string>
+    <string name="toast_saved">进度已保存</string>
+    <string name="toast_locked">该关卡尚未解锁</string>
+
+    <!-- 历史战绩 -->
+    <string name="record_title">历史战绩</string>
+    <string name="record_subtitle">最近 50 条记录，按时间倒序</string>
+    <string name="record_empty">暂无战绩，快去挑战吧</string>
+    <string name="record_item_title">第 %1$d 关 · %2$s</string>
+    <string name="record_result_win">胜利</string>
+    <string name="record_result_lose">失败</string>
+    <string name="record_score">%1$d 分</string>
+    <string name="record_date">%1$s · 用时 %2$d 秒</string>
+    <string name="action_back">返回</string>
+</resources>

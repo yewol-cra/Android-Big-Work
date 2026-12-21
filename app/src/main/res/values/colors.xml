@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- 8-bit 像素风调色板 -->
+    <color name="bg_dark">#0B0F14</color>
+    <color name="panel">#141C24</color>
+    <color name="panel_pressed">#1F2C36</color>
+    <color name="grid_line">#26343F</color>
+    <color name="game_board">#0E151C</color>
+    <color name="pixel_green">#7DFF6B</color>
+    <color name="pixel_green_dark">#3E8F44</color>
+    <color name="snake_body">#58D65A</color>
+    <color name="snake_head">#B7FF8A</color>
+    <color name="pixel_red">#FF5C5C</color>
+    <color name="pixel_gray">#66757F</color>
+    <color name="text_primary">#E6F1FF</color>
+    <color name="text_dim">#8FA3B0</color>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+</resources>
